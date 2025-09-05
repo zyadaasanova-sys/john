@@ -1,0 +1,167 @@
+   /* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.container{
+    width: 80%;
+        margin: auto; 
+
+
+}
+
+
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: 500;
+
+}
+
+
+header{
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    padding: 50px 50px;
+}   */
+
+/* __________________________________________________header */
+  /* #part-1{
+    margin-top: 140px;
+}
+ .part-1{
+    display: flex;
+    justify-content: space-between;
+  
+
+}
+
+.part-1 div{
+    width: 497px;
+    display: flex;
+     flex-direction: column; 
+    gap: 20px ;
+
+}  
+
+.part-1 h1{
+    line-height: 30px;
+font-weight: 700;
+font-size: 44px;
+line-height: 60px;
+
+}
+
+
+.part-1 p{
+    line-height: 20px;
+font-weight: 400;
+font-size: 16px;
+line-height: 30px;
+
+}
+
+
+.part-1 button{
+    background: #FF6464;
+    color: white;
+    width: 208px;
+    padding: 10px 0px;
+    border-radius: 5px ;
+    border: none;
+}  */
+/* __________________________________________________ */
+
+
+
+
+  
+
+/* _______________________________________________________ */
+ /* #part-2{
+    background-color:  #EDF7FA;
+    margin-top: 71px ;
+} 
+.post{
+    display: flex;
+    justify-content: space-between;
+    h4{
+        color: rgb(8, 8, 8);
+        font-size: 22px;
+    } 
+    a{
+        color: aqua;
+    }
+} 
+
+.card-1{
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    background-color: white;
+    padding: 80px 50px;
+     
+    span{
+        margin: 0px 10px;
+    }
+
+} 
+
+.card{
+    display: flex;
+    gap: 100px;
+    padding-bottom: 50px;
+}
+
+
+
+.box{ 
+    display: flex;
+    gap: 50px;
+    padding-top: 50px;
+
+
+}
+
+.box-1{
+    display: flex;
+    gap:30px ;
+    flex-direction: column;
+    data{
+        background-color: black;
+        color: white;
+        padding: 5px 8px;
+        border-radius: 10px;
+        margin-right: 10px;
+    }
+}
+
+.cont{
+    padding: 50px 0px;
+       
+    }
+
+
+
+hr{
+    margin-top: 50px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 50px ;
+    div{
+        display: flex;
+        gap: 20px;
+    }
+}    */
+
+ 
